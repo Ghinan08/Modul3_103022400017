@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            comboBox2 = new ComboBox();
+            cbSatuanAkhir = new ComboBox();
             label1 = new Label();
             label2 = new Label();
             tbNilaiAwal = new TextBox();
@@ -36,17 +36,17 @@
             label4 = new Label();
             tbNilaiAkhir = new TextBox();
             btnConvert = new Button();
-            comboBox1 = new ComboBox();
+            cbSatuanAwal = new ComboBox();
             SuspendLayout();
             // 
-            // comboBox2
+            // cbSatuanAkhir
             // 
-            comboBox2.FormattingEnabled = true;
-            comboBox2.Items.AddRange(new object[] { "Celcius", "Fahrenheit", "Kelvin", "Reamur" });
-            comboBox2.Location = new Point(54, 163);
-            comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(121, 23);
-            comboBox2.TabIndex = 1;
+            cbSatuanAkhir.FormattingEnabled = true;
+            cbSatuanAkhir.Items.AddRange(new object[] { "Celcius", "Fahrenheit", "Kelvin", "Reamur" });
+            cbSatuanAkhir.Location = new Point(54, 163);
+            cbSatuanAkhir.Name = "cbSatuanAkhir";
+            cbSatuanAkhir.Size = new Size(121, 23);
+            cbSatuanAkhir.TabIndex = 1;
             // 
             // label1
             // 
@@ -110,22 +110,23 @@
             btnConvert.TabIndex = 8;
             btnConvert.Text = "Convert";
             btnConvert.UseVisualStyleBackColor = true;
+            btnConvert.Click += btnConvert_Click;
             // 
-            // comboBox1
+            // cbSatuanAwal
             // 
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Items.AddRange(new object[] { "Celcius", "Fahrenheit", "Kelvin", "Reamur" });
-            comboBox1.Location = new Point(54, 81);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(121, 23);
-            comboBox1.TabIndex = 9;
+            cbSatuanAwal.FormattingEnabled = true;
+            cbSatuanAwal.Items.AddRange(new object[] { "Celcius", "Fahrenheit", "Kelvin", "Reamur" });
+            cbSatuanAwal.Location = new Point(54, 81);
+            cbSatuanAwal.Name = "cbSatuanAwal";
+            cbSatuanAwal.Size = new Size(121, 23);
+            cbSatuanAwal.TabIndex = 9;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(comboBox1);
+            Controls.Add(cbSatuanAwal);
             Controls.Add(btnConvert);
             Controls.Add(tbNilaiAkhir);
             Controls.Add(label4);
@@ -133,7 +134,7 @@
             Controls.Add(tbNilaiAwal);
             Controls.Add(label2);
             Controls.Add(label1);
-            Controls.Add(comboBox2);
+            Controls.Add(cbSatuanAkhir);
             Name = "Form1";
             Text = "Form1";
             ResumeLayout(false);
@@ -141,7 +142,7 @@
         }
 
         #endregion
-        private ComboBox comboBox2;
+        private ComboBox cbSatuanAkhir;
         private Label label1;
         private Label label2;
         private TextBox tbNilaiAwal;
@@ -149,6 +150,6 @@
         private Label label4;
         private TextBox tbNilaiAkhir;
         private Button btnConvert;
-        private ComboBox comboBox1;
+        private ComboBox cbSatuanAwal;
     }
 }
